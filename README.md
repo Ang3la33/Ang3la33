@@ -6,15 +6,27 @@
 
 ## About Me
 
-Hello! I'm Angie, a passionate software developer with a love for learning and building innovative solutions.
+Hi, I'm Angie! 👋
 
-- 🔭 I’m currently working on full-stack web development projects.
-- 🌱 I’m currently learning advanced data science techniques and cloud computing.
-- 👯 I’m looking to collaborate on open-source projects and hackathons.
-- 💬 Ask me about Java, JavaScript, Python, and cloud services.
-- 📫 How to reach me: [Email](mailto:angela.smith@keyin.com)
-- 😄 Pronouns: She/Her
-- ⚡ Fun fact: I love hiking and exploring new places.
+I'm an IT Support Specialist and Software Development graduate from Keyin College, passionate about technology, artificial intelligence, problem-solving and helping people succeed.
+
+💻 I currently work in IT support, troubleshooting technical issues and supporting AI adoption.
+
+🤖 I help students navigate AI-powered tools, including ChatGPT and NORMAN.
+
+🔭 I'm currently developing a Python-based OpenAI API Troubleshooting Assistant.
+
+🌱 I'm expanding my knowledge of AI integration, automation, API diagnostics and cloud technologies.
+
+🛠️ My technical interests include React, TypeScript, Java, Spring Boot, REST APIs and full-stack development.
+
+👯 I'm interested in collaborating on open-source projects and innovative AI solutions.
+
+🌐 Explore my portfolio
+
+📫 Contact me
+
+Curiosity drives me. Technology inspires me. Helping people motivates me.
 
 ## Skills
 
