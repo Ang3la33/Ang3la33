@@ -47,12 +47,34 @@ I'm an IT Support Specialist and Software Development graduate from Keyin Colleg
 
 **Curiosity drives me. Technology inspires me. Helping people motivates me.**
 
-## Skills
+## Technical Skills 🛠️
 
-- **Languages**: Java, TypeScript, JavaScript, Python, SQL
-- **Web Development**: React, Node.js, NestJS, Express, HTML, CSS
-- **Cloud Services**: AWS, Azure, Google Cloud
-- **Tools**: Git, Docker, Jira, Figma 
+- **Languages:** Java, TypeScript, JavaScript, Python, SQL
+- **Frontend Development:** React, Angular, HTML, CSS, Tailwind CSS
+- **Backend Development:** Spring Boot, Node.js, NestJS, Express
+- **APIs & Authentication:** REST APIs, JWT, API Integration
+- **Databases:** MySQL
+- **Cloud Services:** AWS (EC2, RDS, S3), Azure, Google Cloud
+- **AI & Automation:** ChatGPT, Claude, Prompt Engineering, AI-Assisted Troubleshooting
+- **Technical Support:** SaaS Troubleshooting, Authentication, Account Permissions, Technical Escalations
+- **Microsoft 365:** Teams, Outlook, Bookings
+- **Development Tools:** Git, GitHub, Docker, CI/CD, VS Code, Jira, Figma
+- **Professional Skills:** Technical Documentation, Customer Experience, User Onboarding, Team Leadership, Process Improvement
+
+## Soft Skills 🤝
+
+- Critical Thinking & Problem-Solving
+- Empathy & Active Listening
+- Clear Technical Communication
+- Customer Relationship Management
+- Cross-Functional Collaboration
+- Leadership & Team Development
+- Conflict Resolution & De-escalation
+- Adaptability & Continuous Learning
+- Time Management & Prioritization
+- Attention to Detail
+- Accountability & Ownership
+- Patience & Emotional Intelligence
 
 ## GitHub Stats
 
