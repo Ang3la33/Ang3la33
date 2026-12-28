@@ -6,27 +6,46 @@
 
 ## About Me
 
-Hi, I'm Angie! 👋
+## Hi, I'm Angie! 👋
 
 I'm an IT Support Specialist and Software Development graduate from Keyin College, passionate about technology, artificial intelligence, problem-solving and helping people succeed.
 
-💻 I currently work in IT support, troubleshooting technical issues and supporting AI adoption.
+### A little about me 💻
 
-🤖 I help students navigate AI-powered tools, including ChatGPT and NORMAN.
+```json
+{
+  "name": "Angela Smith",
+  "role": "IT Support Specialist",
+  "location": "Newfoundland, Canada",
+  "interests": [
+    "Artificial Intelligence",
+    "Software Development",
+    "Problem Solving",
+    "Helping People"
+  ],
+  "openToRelocation": true,
+  "curiosity": "Unlimited",
+  "alwaysLearning": true
+}
+```
 
-🔭 I'm currently developing a Python-based OpenAI API Troubleshooting Assistant.
+### What I'm working on 🚀
 
-🌱 I'm expanding my knowledge of AI integration, automation, API diagnostics and cloud technologies.
+- 💻 Providing technical support, troubleshooting issues and supporting AI adoption.
+- 🤖 Helping students navigate AI-powered tools, including ChatGPT and NORMAN.
+- 🔭 Developing a Python-based OpenAI API Troubleshooting Assistant.
+- 🌱 Expanding my knowledge of AI integration, automation, API diagnostics and cloud technologies.
+- 🛠️ Exploring React, TypeScript, Java, Spring Boot, REST APIs and full-stack development.
+- 👯 Interested in collaborating on open-source projects and innovative AI solutions.
 
-🛠️ My technical interests include React, TypeScript, Java, Spring Boot, REST APIs and full-stack development.
+### Let's connect!
 
-👯 I'm interested in collaborating on open-source projects and innovative AI solutions.
+- 🌐 [Explore my portfolio](https://angela-smith-portfolio.vercel.app)
+- 📫 [Contact me](mailto:Angela.smith@keyin.com)
 
-🌐 Explore my portfolio
+---
 
-📫 Contact me
-
-Curiosity drives me. Technology inspires me. Helping people motivates me.
+**Curiosity drives me. Technology inspires me. Helping people motivates me.**
 
 ## Skills
 
